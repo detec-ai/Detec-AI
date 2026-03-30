@@ -20,7 +20,7 @@ DetecAI is a **free AI content detector and AI humanizer** with no login require
 
 ## 📸 Preview
 
-![DetecAI Preview](https://www.detecai.com/main.png)
+![DetecAI Preview](https://www.detecai.com/images/main.png)
 
 ---
 
